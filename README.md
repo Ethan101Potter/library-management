@@ -1,32 +1,3 @@
-# University Library Management System - Next.js, PostgreSQL, Redis, Upstash, Brevo, Resend, ImageKit FullStack Project
-
-A modern, full-stack university library management solution built with Next.js 15, TypeScript, and Drizzle ORM. BookWise provides comprehensive book borrowing, user management, and administrative features for educational institutions.
-
-![Screenshot 2025-09-16 at 15 00 38](https://github.com/user-attachments/assets/e495275c-a7b2-45aa-bd37-cd37ca1dadf8)
-![Screenshot 2025-09-16 at 15 00 50](https://github.com/user-attachments/assets/e39465de-e514-44c6-b385-29ab210717e9)
-![Screenshot 2025-09-16 at 15 01 00](https://github.com/user-attachments/assets/a610b78a-bf72-4371-8f95-abc5c3bf7179)
-![Screenshot 2025-09-16 at 15 02 05](https://github.com/user-attachments/assets/22a8f0bb-ac89-4ab7-a93f-630306d946a1)
-![Screenshot 2025-09-16 at 15 02 23](https://github.com/user-attachments/assets/89349b88-6b62-4099-8e35-fb90056d6cf4)
-![Screenshot 2025-09-16 at 15 02 38](https://github.com/user-attachments/assets/7cdd7016-dd42-4211-bcb2-7abd34caacb1)
-![Screenshot 2025-09-16 at 15 02 58](https://github.com/user-attachments/assets/82ed8082-54b6-41d7-a8ab-0ff5fa59646a)
-![Screenshot 2025-09-16 at 15 04 06](https://github.com/user-attachments/assets/b025b991-5495-49b1-9b6f-a8c8411e204a)
-![Screenshot 2025-09-16 at 15 04 24](https://github.com/user-attachments/assets/c946f818-a44a-4d2e-ba8c-27dea921876e)
-![Screenshot 2025-09-16 at 15 04 41](https://github.com/user-attachments/assets/b60521d6-4597-4ad7-a3a3-1cedf41a0d0e)
-![Screenshot 2025-09-16 at 15 04 58](https://github.com/user-attachments/assets/864b1033-6aa6-420b-a6a4-7420fec78652)
-![Screenshot 2025-09-16 at 15 05 09](https://github.com/user-attachments/assets/854cb805-d12a-4923-8d8a-2832f5594343)
-![Screenshot 2025-09-16 at 15 05 36](https://github.com/user-attachments/assets/0eacf5a5-5b47-43cb-8c05-203aba379296)
-![Screenshot 2025-09-16 at 15 05 50](https://github.com/user-attachments/assets/9d004d70-20ee-406e-8c90-047e05fabb86)
-![Screenshot 2025-09-16 at 15 06 03](https://github.com/user-attachments/assets/beac954e-8ace-452c-9dac-e9518d4ccb14)
-![Screenshot 2025-09-16 at 15 06 14](https://github.com/user-attachments/assets/fe312128-bd0f-427f-ac26-5ad218dc9207)
-![Screenshot 2025-09-16 at 15 06 20](https://github.com/user-attachments/assets/d4d516a9-22d2-4d53-b1bf-9f777cea2906)
-![Screenshot 2025-09-16 at 15 07 49](https://github.com/user-attachments/assets/c2218bb1-52d9-4705-a252-85a2287a0b27)
-![Screenshot 2025-09-16 at 15 08 19](https://github.com/user-attachments/assets/0a3c6b4d-734e-4450-b322-fec62daec6f6)
-![Screenshot 2025-09-16 at 15 08 38](https://github.com/user-attachments/assets/715470c5-db57-4a71-8141-f559bf82ddd1)
-![Screenshot 2025-09-16 at 15 08 50](https://github.com/user-attachments/assets/3db52269-da0a-4bef-9216-8451ac2f7676)
-![Screenshot 2025-09-16 at 15 09 23](https://github.com/user-attachments/assets/1548d4a8-16fc-49b4-a47d-2ea86f257f30)
-
----
-
 Built with Next.js, TypeScript, Postgres, the University Library Management System is a production-grade platform featuring a public-facing app and admin interface. It offers advanced functionalities like seamless book borrowing with reminders and receipts, robust user management, automated workflows, optimized tech stack for real-world scalability.
 
 - **Live-Demo:** [https://university-library-managment.vercel.app/](https://university-library-managment.vercel.app/)
@@ -1006,11 +977,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-### **Getting Help**
 
-- 📧 Email: <arnob_t78@yahoo.com>
-- 🌐 Portfolio: [https://arnob-mahmud.vercel.app/](https://arnob-mahmud.vercel.app/)
-- 🐛 Issues: [GitHub Issues](https://github.com/your-username/university-library/issues)
 
 ### **Documentation**
 
@@ -1019,7 +986,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - 🎨 [Tailwind CSS Documentation](https://tailwindcss.com/docs)
 - 🔐 [NextAuth.js Documentation](https://next-auth.js.org/)
 
----
 
 ## 🎯 Roadmap
 
